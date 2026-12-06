@@ -1,0 +1,29 @@
+{
+  "routed_by_hub_listener": true,
+  "status": "completed",
+  "executed_by_node": "AceStep 1.5",
+  "node_id": "Node 18",
+  "tool": "generate_music",
+  "engine_requested": "acestep",
+  "engine_used": "ace-step-1.5",
+  "prompt": "Traditional Vietnamese folk fusion instrumental soundtrack, peaceful bamboo flute sao truc, plucked dan tranh zither, resonant dan bau monochord, gentle lotus pond harp arpeggios, warm uplifting cultural adventure background music, high fidelity",
+  "genre": "cinematic",
+  "bpm": 96.0,
+  "key": "D major",
+  "duration_sec": 90.0,
+  "audio_policy": "STRICT_INSTRUMENTAL_NO_VOCALS",
+  "instrumental_only": true,
+  "deliverable_path": "E:\\Playground Games Projects\\games\\002-echoes-of-vietnam\\promo\\echoes_of_vietnam_acestep_bgm.wav",
+  "audio_path": "E:\\Playground Games Projects\\games\\002-echoes-of-vietnam\\promo\\echoes_of_vietnam_acestep_bgm.wav",
+  "probe": {
+    "verified": true,
+    "duration_sec": 90.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "pcm_f32le",
+    "size_bytes": 34560088
+  },
+  "zero_c_env_temp": "E:\\AI_Ecosystem_Nodes\\AceStep 1.5\\workspace\\temp",
+  "watermark": "@2026-2026. Developed by MrLuke1618.\nYouTube: https://www.youtube.com/@luke1618gamer/ | TikTok: https://www.tiktok.com/@hoangcao2704 | GitHub: https://github.com/MrLuke1618/",
+  "timestamp": "2026-11-23T09:10:24.289972"
+}

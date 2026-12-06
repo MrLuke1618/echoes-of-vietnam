@@ -1,0 +1,11 @@
+=== FLOW AI 16:9 YOUTUBE THUMBNAIL PROMPT: Echoes of Vietnam (Game #2) ===
+Game ID: 002 | Genre: Cultural Action-Adventure & 34-Province Mini-Game Anthology
+Playable URL: https://playground.google/g/GcJTxO
+
+--- COPY-PASTE INTO GOOGLE FLOW AI (16:9 WIDESCREEN) ---
+16:9 high-CTR YouTube gaming thumbnail key art featuring a vibrant painterly portrait for 'Echoes of Vietnam' (Cultural Action-Adventure & 34-Province Mini-Game Anthology). Focal subject on the right two-thirds: a stylized Vietnamese traveler wearing a golden Nón Lá conical bamboo hat, emerald-and-gold celestial brocade cloak with shimmering amber Spirit Wings, holding a glowing warm Lotus Silk Lantern near a calm face full of wonder. Visual style and color palette: lush watercolor Vietnamese heritage (#061512 Deep Emerald, #F59E0B Amber-Gold, #34D399 Jade Glow, #F472B6 Lotus Pink, #FEF3C7 Warm Parchment). Background: atmospheric twilight limestone karsts of Northern Vietnam reflected in an emerald lotus pond with glowing lanterns floating skyward and golden koi swimming below. Leave clean dark emerald atmospheric negative space on the left third for bold YouTube title text overlay. No watermarks, no UI clutter, no tiny unreadable text, sharp focal detail, 4K painterly illustration.
+
+--- RECOMMENDED YOUTUBE THUMBNAIL TEXT OVERLAY (ADD IN EDITOR / CANVA) ---
+Main Hook (Top-Left, 2-4 words): GAME #2! 34 WORLDS
+Sub-Badge (Accent Pill): VOTE BY DEC 6 • PLAY FREE
+Key Selling Points: 34 Vietnamese Provinces (North to South); 34 Unique Mini-Games; 12 Outfits + Spirit Wings; 15 Cultural Songs; HUD-Free Photo Mode
