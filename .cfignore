@@ -1,1 +1,4 @@
+.wrangler/
 promo/
+youtube_publish/
+*.tmp
